@@ -1,0 +1,15 @@
+app/
+.github/
+.vscode/
+src/
+agentdb*
+ruvector.db
+PRESETS_DNA.js
+slider_*.json
+ui_order_validation.json
+CLAUDE.md
+FAÇONNAGE*
+.doppler.yaml
+host.json
+.funcignore
+tests/

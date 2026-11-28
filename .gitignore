@@ -131,3 +131,9 @@ compare_pose.py
 app/assets/presets/1000*.png
 app/assets/presets/10010.png
 app/calibration_v8_chair_k*.js
+
+# Public deployment output and local QA
+public-site/
+test-results/
+playwright-report/
+.openai/

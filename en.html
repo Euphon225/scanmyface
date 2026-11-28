@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Scan your face. Build your player. — ScanMyFace.tech</title>
+    <meta
+      name="description"
+      content="ScanMyFace is developing a new way to recreate your face in FC27. Join the waitlist for project updates."
+    />
+    <meta name="theme-color" content="#0a0a0c" />
+    <link rel="canonical" href="https://scanmyface.tech/en.html" />
+    <meta
+      property="og:title"
+      content="Scan your face. Build your player. — ScanMyFace.tech"
+    />
+    <meta
+      property="og:description"
+      content="ScanMyFace is developing a new way to recreate your face in FC27. Join the waitlist for project updates."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://scanmyface.tech/assets/favicon.png"
+    />
+    <link rel="icon" href="/assets/favicon.png" type="image/png" />
+    <link
+      rel="preload"
+      as="image"
+      href="/assets/portrait-player.webp"
+      fetchpriority="high"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <script defer src="/assets/deployment.js"></script>
+    <script defer src="/assets/site.js"></script>
+    <script defer src="/assets/demo.js"></script>
+    <link rel="alternate" hreflang="fr" href="https://scanmyface.tech/" />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://scanmyface.tech/en.html"
+    />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+      <nav class="wrap nav" aria-label="Navigation">
+        <a class="logo" href="/" aria-label="ScanMyFace.tech — accueil"
+          ><img src="/assets/favicon.png" width="40" height="40" alt="" /><span
+            >SCANMYFACE<span class="brand-tech">.tech</span></span
+          ></a
+        >
+        <div class="nav-links">
+          <a href="#project">The project</a><a href="#how">How it works</a
+          ><a href="#faq">FAQ</a>
+        </div>
+        <div class="nav-end">
+          <a class="language" href="/" data-event="language_switch" lang="fr"
+            >FR</a
+          ><a
+            class="button small"
+            href="#waitlist"
+            data-event="waitlist_cta_nav"
+            >Join the waitlist <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="status-mark"></span>FC27 IN DEVELOPMENT
+          </p>
+          <h1>Scan your <br />face. <br /><span>Build your player.</span></h1>
+          <p class="lead">
+            Your face as the starting point. A recipe of settings to recreate in
+            the game. The next chapter of ScanMyFace is in development for FC27.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#waitlist" data-event="waitlist_cta_hero"
+              >Join the waitlist <span aria-hidden="true">→</span></a
+            ><a class="text-link" href="#project"
+              >Explore the project <span aria-hidden="true">↓</span></a
+            >
+          </div>
+          <p class="micro hero-note">
+            <span aria-hidden="true">↳</span> Free waitlist. The service is not
+            open yet.
+          </p>
+        </div>
+        <div
+          class="hero-art"
+          id="scan-demo"
+          data-phase="photo"
+          data-photo-label="REFERENCE PHOTO"
+          data-scan-label="FACIAL LANDMARKS"
+          data-recipe-label="YOUR SETTINGS RECIPE"
+        >
+          <div class="studio">
+            <div class="studio-meta">
+              <span class="studio-id">SMF / 027</span
+              ><span id="demo-phase-label">REFERENCE PHOTO</span
+              ><span class="studio-dot" aria-hidden="true"></span>
+            </div>
+            <div class="portrait-frame">
+              <div class="portrait-media">
+                <img
+                  class="player-photo"
+                  src="/assets/portrait-player.webp"
+                  alt="Photographic portrait of a fictional football player, illustrating the journey from a face to character settings."
+                  width="960"
+                  height="1440"
+                  fetchpriority="high"
+                /><img
+                  class="landmark-overlay"
+                  src="/assets/portrait-landmarks.svg"
+                  alt=""
+                  aria-hidden="true"
+                  width="960"
+                  height="1440"
+                />
+              </div>
+              <div class="portrait-vignette"></div>
+              <div class="scan-corners" aria-hidden="true">
+                <i></i><i></i><i></i><i></i>
+              </div>
+              <span class="portrait-index" aria-hidden="true">01 — FACE</span>
+            </div>
+            <div class="analysis-caption" aria-hidden="true">
+              <span>SMF</span><span>FACIAL LANDMARKS</span><i></i>
+            </div>
+            <div class="recipe-sheet" aria-hidden="true">
+              <div class="sheet-top">
+                <span>EXAMPLE RECIPE</span
+                ><svg
+                  viewBox="0 0 24 24"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <path d="m5 12 4 4 10-10" />
+                </svg>
+              </div>
+              <h3>Facial shaping</h3>
+              <div class="sheet-tabs">
+                <span>SKELETON</span><span>01—03</span>
+              </div>
+              <div class="recipe-setting" style="--order: 0">
+                <div><span>Jaw</span><small>Width</small></div>
+                <div class="recipe-track">
+                  <span style="--value: 62%"></span>
+                </div>
+                <b>62</b>
+              </div>
+              <div class="recipe-setting" style="--order: 1">
+                <div><span>Chin</span><small>Height</small></div>
+                <div class="recipe-track">
+                  <span style="--value: 48%"></span>
+                </div>
+                <b>48</b>
+              </div>
+              <div class="recipe-setting" style="--order: 2">
+                <div><span>Nose</span><small>Width</small></div>
+                <div class="recipe-track">
+                  <span style="--value: 55%"></span>
+                </div>
+                <b>55</b>
+              </div>
+              <div class="sheet-bottom">
+                <span>Recreate in the game’s character creator</span
+                ><span aria-hidden="true">→</span>
+              </div>
+            </div>
+          </div>
+          <div class="demo-controls" role="group" aria-label="Animation steps">
+            <button
+              type="button"
+              class="demo-step active"
+              data-phase="photo"
+              aria-pressed="true"
+            >
+              <span>01</span>Photo</button
+            ><span class="demo-connector" aria-hidden="true"></span
+            ><button
+              type="button"
+              class="demo-step"
+              data-phase="scan"
+              aria-pressed="false"
+            >
+              <span>02</span>Scan</button
+            ><span class="demo-connector" aria-hidden="true"></span
+            ><button
+              type="button"
+              class="demo-step"
+              data-phase="recipe"
+              aria-pressed="false"
+            >
+              <span>03</span>Recipe</button
+            ><button
+              class="replay"
+              type="button"
+              aria-label="Pause animation"
+              title="Pause animation"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="17"
+                height="17"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path d="M8 5v14M16 5v14" />
+              </svg>
+            </button>
+          </div>
+          <p class="visual-caption">Illustrative portrait · example values</p>
+          <noscript><p class="micro">Photo → Scan → Recipe</p></noscript>
+        </div>
+      </section>
+      <div class="proof-strip">
+        <div class="wrap">
+          <span><b>01</b>A reference face</span><i aria-hidden="true">→</i
+          ><span><b>02</b>A scan of your features</span
+          ><i aria-hidden="true">→</i><span><b>03</b>A recipe to recreate</span>
+        </div>
+      </div>
+      <section id="project" class="wrap project section reveal">
+        <div>
+          <p class="eyebrow">01 / THE SAME CORE IDEA</p>
+          <h2>It’s your player. <br /><span>It should show.</span></h2>
+        </div>
+        <div class="project-copy">
+          <p>
+            Choose a position, a club, a style of play. And finally, recognise
+            yourself in your player’s face.
+          </p>
+          <p>
+            ScanMyFace is working on the connection between your features and
+            the character creator’s settings. The intended result: a clear
+            recipe, area by area, to recreate yourself in the game.
+          </p>
+          <a
+            class="text-link"
+            href="#waitlist"
+            data-event="waitlist_cta_project"
+            >Join the waitlist <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+      <section id="how" class="how section wrap reveal">
+        <div class="method-title">
+          <div>
+            <p class="eyebrow">02 / FROM FACE TO VALUES</p>
+            <h2>One scan. <br />One recipe. <br /><span>Your game.</span></h2>
+          </div>
+          <p class="muted">
+            No files to install in the game. The goal is to guide you through
+            its own creation settings.
+          </p>
+        </div>
+        <div class="method-steps">
+          <article class="method-step">
+            <div class="method-meta">
+              <span>01 / PHOTO</span
+              ><svg
+                viewBox="0 0 48 48"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.3"
+              >
+                <path d="M16 8h-8v8M32 8h8v8M8 32v8h8M40 32v8h-8" />
+                <path d="M17 23a7 10 0 1 0 14 0 7 10 0 1 0-14 0" />
+              </svg>
+            </div>
+            <h3>Your face is the reference.</h3>
+            <p>
+              A front-facing photo as the starting point. Your face sets the
+              direction, rather than a preset picked at random.
+            </p>
+          </article>
+          <article class="method-step">
+            <div class="method-meta">
+              <span>02 / SCAN</span
+              ><img src="/assets/favicon.png" width="48" height="48" alt="" />
+            </div>
+            <h3>The scan makes the connection.</h3>
+            <p>
+              Features and proportions provide the reference points for working
+              on each part of the face.
+            </p>
+          </article>
+          <article class="method-step">
+            <div class="method-meta">
+              <span>03 / RECIPE</span
+              ><svg
+                viewBox="0 0 48 48"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.3"
+              >
+                <path d="M9 13h30M9 24h30M9 35h30" />
+                <path d="M18 9v8M30 20v8M22 31v8" />
+              </svg>
+            </div>
+            <h3>Recreate the recipe.</h3>
+            <p>
+              A sheet of values to enter in the game’s creator, then fine-tune
+              to your liking.
+            </p>
+          </article>
+        </div>
+        <p class="micro method-note">
+          Intended experience for the FC27 version. Concept animation, not a
+          scan result.
+        </p>
+      </section>
+      <section class="roadmap section reveal">
+        <div class="wrap road-grid">
+          <div>
+            <p class="eyebrow">03 / THE NEXT CHAPTER</p>
+            <h2>Resemblance <br />before promises.</h2>
+            <p class="muted">
+              The FC26 experience showed us what needed to improve. We’re
+              preparing what comes next for FC27: validate the result, refine
+              the recipe, then test it with players.
+            </p>
+          </div>
+          <ol class="timeline">
+            <li class="">
+              <span class="timeline-dot"></span>
+              <p class="eyebrow">Now</p>
+              <h3>Research & development</h3>
+            </li>
+            <li class="current">
+              <span class="timeline-dot"></span>
+              <p class="eyebrow">In progress</p>
+              <h3>Preparing the FC27 version</h3>
+            </li>
+            <li class="">
+              <span class="timeline-dot"></span>
+              <p class="eyebrow">Next</p>
+              <h3>Testing and a gradual rollout</h3>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section id="faq" class="wrap section faq reveal">
+        <div>
+          <p class="eyebrow">04 / YOUR QUESTIONS</p>
+          <h2>Here’s where <br />we really are.</h2>
+        </div>
+        <div class="questions">
+          <details>
+            <summary>
+              Is it available for FC27 yet?<span aria-hidden="true">+</span>
+            </summary>
+            <p>
+              Not yet. The project is in development. Join the waitlist for
+              updates and news about testing. No launch date has been announced.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Where is the old FC26 app?<span aria-hidden="true">+</span>
+            </summary>
+            <p>
+              The old app has been removed from the public site. We’re focusing
+              on the next version rather than offering an experience that no
+              longer meets our goals.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Will I receive a file to install?<span aria-hidden="true">+</span>
+            </summary>
+            <p>
+              The goal is to provide setting values to enter in the game’s
+              character creator. No game modification files are planned for this
+              experience.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Does it cost anything to join?<span aria-hidden="true">+</span>
+            </summary>
+            <p>
+              No. The waitlist is free with no commitment. There are no
+              purchases or subscriptions on this site.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Do I need to upload a photo now?<span aria-hidden="true">+</span>
+            </summary>
+            <p>
+              No. We only ask for your email address and, optionally, your
+              platform. This site does not collect photos.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="waitlist" class="waitlist section">
+        <div class="wrap wait-grid">
+          <div>
+            <p class="eyebrow">FC27 / THE WAITLIST</p>
+            <h2>The next face <br /><span>could be yours.</span></h2>
+            <p class="muted">
+              Get updates on development and the opening of testing. Leave your
+              email to follow what comes next, with no commitment.
+            </p>
+            <a
+              class="contact"
+              href="mailto:support@scanmyface.tech"
+              data-event="contact_click"
+              >Any questions? support@scanmyface.tech →</a
+            >
+          </div>
+          <form id="waitlist-form" action="/api/waitlist" method="post">
+            <label for="email">Your email address</label
+            ><input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              maxlength="254"
+              required
+            /><label for="platform">Your platform (optional)</label
+            ><select id="platform" name="platform">
+              <option value="">Choose a platform</option>
+              <option value="playstation">PlayStation</option>
+              <option value="xbox">Xbox</option>
+              <option value="pc">PC</option>
+              <option value="switch">Nintendo Switch</option>
+              <option value="other">Other / undecided</option>
+            </select>
+            <div class="honey" aria-hidden="true">
+              <label for="website">Website</label
+              ><input
+                id="website"
+                name="website"
+                type="text"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </div>
+            <label class="consent"
+              ><input type="checkbox" name="consent" required /><span
+                >I agree to receive emails about ScanMyFace updates and FC27
+                testing. <a href="/privacy.html">Privacy</a>.</span
+              ></label
+            ><button class="button" type="submit">
+              Keep me posted <span aria-hidden="true">→</span>
+            </button>
+            <p
+              id="form-status"
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+              tabindex="-1"
+            ></p>
+            <p class="micro">
+              No payment. No photo. Unsubscribe whenever you like.
+            </p>
+            <noscript
+              ><p>
+                Enable JavaScript to use this form, or email
+                <a href="mailto:support@scanmyface.tech"
+                  >support@scanmyface.tech</a
+                >.
+              </p></noscript
+            >
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <div class="foot-top">
+        <a class="logo" href="/" aria-label="ScanMyFace.tech — accueil"
+          ><img src="/assets/favicon.png" width="40" height="40" alt="" /><span
+            >SCANMYFACE<span class="brand-tech">.tech</span></span
+          ></a
+        >
+        <div>
+          <a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a
+          ><a href="mailto:support@scanmyface.tech" data-event="contact_click"
+            >Contact →</a
+          >
+        </div>
+      </div>
+      <div class="foot-social">
+        <a
+          href="https://x.com/scanmyfaces"
+          target="_blank"
+          rel="noopener noreferrer"
+          >X / Twitter <span aria-hidden="true">→</span></a
+        >
+      </div>
+      <div class="foot-bottom">
+        <span>© 2026 ScanMyFace</span
+        ><span
+          >An independent project. Not affiliated with EA SPORTS or Electronic
+          Arts.</span
+        >
+      </div>
+    </footer>
+  </body>
+</html>
